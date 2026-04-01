@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Local runtime/generated data
+users.xlsx
+appointments_bookings.csv
+appointments_dataset.csv
+waiting_time_model.pkl
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
